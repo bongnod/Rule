@@ -1,0 +1,9 @@
+# Microsoft 服务直连规则（Loon）
+# 来源：2026-11-24 请求记录，Windows App（远程桌面）访问的微软端点当时都走到 FINAL 兜底、经 JMS 节点，改直连
+# 用法：Loon [Remote Rule] 加一行
+# https://raw.githubusercontent.com/bongnod/Rule/main/loon/Microsoft.list, policy=DIRECT, tag=Microsoft, enabled=true
+
+DOMAIN-SUFFIX,office.com,DIRECT
+DOMAIN-SUFFIX,microsoft.com,DIRECT
+DOMAIN-SUFFIX,appcenter.ms,DIRECT
+IP-CIDR,103.106.191.28/32,DIRECT,no-resolve
