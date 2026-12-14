@@ -1,0 +1,11 @@
+# Microsoft 服务直连规则（Quantumult X）
+# 来源：2026-11-24 请求记录，Windows App（远程桌面）访问的微软端点当时都走到 FINAL 兜底、经 JMS 节点，改直连
+# 2026-12-11 更新：远程桌面 IP 改为 103.116.246.190（旧 103.106.191.28 的香港机已删），当时走 FINAL 兜底、经硅谷-HY2
+# 2026-12-14 新增：QX 版，与 loon/Microsoft.list 规则相同
+# 用法：QX [filter_remote] 加一行
+# https://raw.githubusercontent.com/bongnod/Rule/main/QX/Microsoft.list, tag=Microsoft, enabled=true
+
+DOMAIN-SUFFIX,office.com,DIRECT
+DOMAIN-SUFFIX,microsoft.com,DIRECT
+DOMAIN-SUFFIX,appcenter.ms,DIRECT
+IP-CIDR,103.116.246.190/32,DIRECT,no-resolve
